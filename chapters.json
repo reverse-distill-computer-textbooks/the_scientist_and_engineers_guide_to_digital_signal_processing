@@ -1,0 +1,177 @@
+[
+  {
+    "title": "Start here",
+    "file": "start.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "1. What engineers do with sampled signals",
+    "file": "chapters/01.md",
+    "part": "Foundations"
+  },
+  {
+    "title": "2. From a noisy trace to a statistical model",
+    "file": "chapters/02.md",
+    "part": "Foundations"
+  },
+  {
+    "title": "3. Crossing between analog waveforms and sample codes",
+    "file": "chapters/03.md",
+    "part": "Foundations"
+  },
+  {
+    "title": "4. Choose and benchmark the software representation",
+    "file": "chapters/04.md",
+    "part": "Foundations"
+  },
+  {
+    "title": "5. Use superposition only when the model earns it",
+    "file": "chapters/05.md",
+    "part": "Foundations"
+  },
+  {
+    "title": "6. Build an LTI output from weighted shifts",
+    "file": "chapters/06.md",
+    "part": "Foundations"
+  },
+  {
+    "title": "7. Reason about kernels, matches, and cost",
+    "file": "chapters/07.md",
+    "part": "Foundations"
+  },
+  {
+    "title": "8. From samples to Fourier coordinates",
+    "file": "chapters/08.md",
+    "part": "Spectra and transforms"
+  },
+  {
+    "title": "9. Three useful jobs for one transform",
+    "file": "chapters/09.md",
+    "part": "Spectra and transforms"
+  },
+  {
+    "title": "10. Predict spectral changes without recomputing",
+    "file": "chapters/10.md",
+    "part": "Spectra and transforms"
+  },
+  {
+    "title": "11. Prototype signals and the spectra they imply",
+    "file": "chapters/11.md",
+    "part": "Spectra and transforms"
+  },
+  {
+    "title": "12. Compute the same DFT with less work",
+    "file": "chapters/12.md",
+    "part": "Spectra and transforms"
+  },
+  {
+    "title": "13. Transfer the ideas to continuous waveforms",
+    "file": "chapters/13.md",
+    "part": "Spectra and transforms"
+  },
+  {
+    "title": "14. Specify the filter by what must survive",
+    "file": "chapters/14.md",
+    "part": "Spectra and transforms"
+  },
+  {
+    "title": "15. Smooth samples with a sliding window",
+    "file": "chapters/15.md",
+    "part": "Filters"
+  },
+  {
+    "title": "16. Approximate an ideal frequency cutoff with a finite kernel",
+    "file": "chapters/16.md",
+    "part": "Filters"
+  },
+  {
+    "title": "17. Fit a filter to a specific response or error criterion",
+    "file": "chapters/17.md",
+    "part": "Filters"
+  },
+  {
+    "title": "18. Apply long FIR filters with frequency-domain blocks",
+    "file": "chapters/18.md",
+    "part": "Filters"
+  },
+  {
+    "title": "19. Use feedback to obtain a long response from few coefficients",
+    "file": "chapters/19.md",
+    "part": "Filters"
+  },
+  {
+    "title": "20. Spend allowable ripple on a sharper transition",
+    "file": "chapters/20.md",
+    "part": "Filters"
+  },
+  {
+    "title": "21. Compare filters using the application's failure modes",
+    "file": "chapters/21.md",
+    "part": "Filters"
+  },
+  {
+    "title": "22. Processing sound for people and machines",
+    "file": "chapters/22.md",
+    "part": "Applications and implementation"
+  },
+  {
+    "title": "23. From a captured scene to displayed pixels",
+    "file": "chapters/23.md",
+    "part": "Applications and implementation"
+  },
+  {
+    "title": "24. Build linear image operators from kernels",
+    "file": "chapters/24.md",
+    "part": "Applications and implementation"
+  },
+  {
+    "title": "25. Assess and restore image detail",
+    "file": "chapters/25.md",
+    "part": "Applications and implementation"
+  },
+  {
+    "title": "26. Learn a signal detector and tune a filter",
+    "file": "chapters/26.md",
+    "part": "Applications and implementation"
+  },
+  {
+    "title": "27. Compression exploits predictable structure",
+    "file": "chapters/27.md",
+    "part": "Applications and implementation"
+  },
+  {
+    "title": "28. Processors built for predictable signal workloads",
+    "file": "chapters/28.md",
+    "part": "Applications and implementation"
+  },
+  {
+    "title": "29. Bring up and measure an audio DSP chain",
+    "file": "chapters/29.md",
+    "part": "Applications and implementation"
+  },
+  {
+    "title": "30. Complex arithmetic as a tool for signals",
+    "file": "chapters/30.md",
+    "part": "Applications and implementation"
+  },
+  {
+    "title": "31. From sinusoidal components to complex Fourier coefficients",
+    "file": "chapters/31.md",
+    "part": "Complex-domain methods"
+  },
+  {
+    "title": "32. Use the Laplace plane for continuous-time systems",
+    "file": "chapters/32.md",
+    "part": "Complex-domain methods"
+  },
+  {
+    "title": "33. Translate difference equations into z-domain structure",
+    "file": "chapters/33.md",
+    "part": "Complex-domain methods"
+  },
+  {
+    "title": "34. Why leading digits can follow a logarithmic distribution",
+    "file": "chapters/34.md",
+    "part": "Complex-domain methods"
+  }
+]
